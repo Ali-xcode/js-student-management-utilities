@@ -30,3 +30,9 @@ averageScore(students);
 searchByName(students, "sam");
 getSummary(students);
 ```
+
+You can also import the functions into another Node.js file:
+
+```javascript
+const { calculateGrade, averageScore } = require("./utils");
+```
