@@ -19,6 +19,8 @@ Make sure Node.js is installed, then run:
 node utils.js
 ```
 
+The script prints example results and checks empty arrays, search matching, and grade boundaries.
+
 ## Example Functions
 
 ```javascript
